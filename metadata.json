@@ -1,0 +1,6 @@
+{
+  "name": "Daily Routine Optimizer",
+  "description": "An AI-powered daily routine planner that schedules office hours, prayer times, physical exercises, and focus hours, syncing with Google Calendar.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
